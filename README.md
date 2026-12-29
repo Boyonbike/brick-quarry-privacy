@@ -1,8 +1,8 @@
 # Brick Quarry privacy policy
 
-Last updated: 28 December 2026. Developer: Boyonbike.
+Last updated: 29 December 2026. Developer: Boyonbike.
 
-Brick Quarry does not collect, share or sell any data about you. It has no ads, no accounts and no analytics.
+We do not collect, share or sell any data about you. Brick Quarry has no ads, no accounts and no analytics of its own.
 
 ## On your phone
 
@@ -10,15 +10,19 @@ Your scores, progress and settings are saved on your phone. If you use Android's
 
 ## Buying the full game
 
-Google Play takes the payment. The game only learns whether you own it, never your name or card. Google handles your data, and any diagnostics from its payment software, under its own privacy policy: https://policies.google.com/privacy
+Google Play takes the payment. The game only learns whether you own it, never your name or card. Google's payment software is part of the game. It connects to Google Play, and may send Google diagnostics about how it is working. Google handles these under its own privacy policy: https://policies.google.com/privacy
 
 ## Reminders
 
 Your phone makes them itself. Turn them off at any time in Settings.
 
+## Sharing a result
+
+We have no servers, and your results are not sent to us. If you tap Share, your phone sends the result with the app you pick, under that app's own privacy policy.
+
 ## Children
 
-The game is the same for everyone, and collects nothing from anyone of any age.
+The game is the same for everyone, and we collect nothing from anyone of any age.
 
 ## Questions
 
