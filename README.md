@@ -1,6 +1,6 @@
 # Brick Quarry privacy policy
 
-Last updated: 29 December 2026. Developer: Boyonbike.
+Last updated: 29 December 2026. Developer: 299Games.
 
 We do not collect, share or sell any data about you. Brick Quarry has no ads, no accounts and no analytics of its own.
 
